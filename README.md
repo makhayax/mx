@@ -18,6 +18,7 @@ Copy the link that fits what the client needs and send it on WhatsApp.
 
 | Send this when… | Link |
 |---|---|
+| **Any request from a tenant who already rents**: moving out, receipts, payment history, a new room, their MakhayaX link (landlords can fill it in for their tenant too) | https://makhayax.github.io/mx/help |
 | They are looking for a room (Telegram) | https://t.me/MakhayaX_bot?start=find |
 | They are looking for a room (website) | https://makhayax.github.io/mx/find-room |
 | They saw a room ad and want to check it before paying | https://makhayax.github.io/mx/check-room |

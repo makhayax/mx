@@ -25,7 +25,7 @@ Short links for MakhayaX: township rentals made simple. Send these to landlords 
 | Register in your landlord's room (your landlord shares it) | `makhayax.github.io/mx/join?code=` + the code MakhayaX sends |
 | My MakhayaX: agree, send slips, receipts, sign the lease (personal) | `makhayax.github.io/mx/me?code=` + the code MakhayaX sends |
 | Viewing times (personal) | `makhayax.github.io/mx/viewing?code=` + the code MakhayaX sends |
-| I'm moving out | https://t.me/MakhayaX_bot?start=move |
+| I'm moving out (no Telegram needed: WhatsApp us and we send your moving-out link) | https://wa.me/27684804970?text=Hi%20MakhayaX%2C%20I%27m%20moving%20out |
 | Moving-out form (personal) | `makhayax.github.io/mx/moving-out?code=` + the code MakhayaX sends |
 | Move-in / move-out checklist (personal) | `makhayax.github.io/mx/checklist?code=` + the code MakhayaX sends |
 | Rate a neighbour who is moving out (personal) | `makhayax.github.io/mx/rate?code=` + the code MakhayaX sends |

@@ -11,8 +11,8 @@ Short links for MakhayaX: township rentals made simple. Send these to landlords 
 | Register as a landlord | https://makhayax.github.io/mx/landlord |
 | See a demo dashboard | https://makhayax.github.io/mx/demo |
 | My dashboard | https://makhayax.github.io/mx/dashboard |
-| Link for your tenants (personal) | https://makhayax.github.io/mx/join?code=… |
-| Viewing times for your room (personal) | https://makhayax.github.io/mx/viewing?code=… |
+| Link for your tenants (personal) | `makhayax.github.io/mx/join?code=` + the code MakhayaX sends |
+| Viewing times for your room (personal) | `makhayax.github.io/mx/viewing?code=` + the code MakhayaX sends |
 
 ## For tenants
 
@@ -22,15 +22,15 @@ Short links for MakhayaX: township rentals made simple. Send these to landlords 
 | Find a room in Telegram | https://t.me/MakhayaX_bot?start=find |
 | Check a room before you pay | https://makhayax.github.io/mx/check-room |
 | Check a room in Telegram | https://t.me/MakhayaX_bot?start=check |
-| Register in your landlord's room (your landlord shares it) | https://makhayax.github.io/mx/join?code=… |
-| My MakhayaX: agree, send slips, receipts, sign the lease (personal) | https://makhayax.github.io/mx/me?code=… |
-| Viewing times (personal) | https://makhayax.github.io/mx/viewing?code=… |
+| Register in your landlord's room (your landlord shares it) | `makhayax.github.io/mx/join?code=` + the code MakhayaX sends |
+| My MakhayaX: agree, send slips, receipts, sign the lease (personal) | `makhayax.github.io/mx/me?code=` + the code MakhayaX sends |
+| Viewing times (personal) | `makhayax.github.io/mx/viewing?code=` + the code MakhayaX sends |
 | I'm moving out | https://t.me/MakhayaX_bot?start=move |
-| Moving-out form (personal) | https://makhayax.github.io/mx/moving-out?code=… |
-| Move-in / move-out checklist (personal) | https://makhayax.github.io/mx/checklist?code=… |
-| Rate a neighbour who is moving out (personal) | https://makhayax.github.io/mx/rate?code=… |
+| Moving-out form (personal) | `makhayax.github.io/mx/moving-out?code=` + the code MakhayaX sends |
+| Move-in / move-out checklist (personal) | `makhayax.github.io/mx/checklist?code=` + the code MakhayaX sends |
+| Rate a neighbour who is moving out (personal) | `makhayax.github.io/mx/rate?code=` + the code MakhayaX sends |
 
-**Personal links** end in `?code=…`. MakhayaX makes them for one person, so never share someone's personal link with anyone else. To make a long app link short, keep everything after `page=me&` (or `page=join&`, and so on) and put it after the short link, e.g. `https://makhayax.github.io/mx/me?code=…`.
+**Personal links** only work with the real code MakhayaX sends to that person (a viewing link, for example, is sent when a tenant asks to view a room). They end in `?code=…`. MakhayaX makes them for one person, so never share someone's personal link with anyone else. To make a long app link short, keep everything after `page=me&` (or `page=join&`, and so on) and put it after the short link, e.g. `https://makhayax.github.io/mx/me?code=…`.
 
 ## How the short links work
 
